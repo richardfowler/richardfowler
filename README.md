@@ -43,7 +43,7 @@ I'm also pursuing a degree in **Software Engineering** at Anhanguera (expected 2
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=richardfowler&hide_border=true&background=0d1117&ring=008D60&fire=00A9AC&currStreakLabel=00A9AC" alt="GitHub streak"/>
+  <img src="https://streak-stats.demolab.com?user=richardfowler&hide_border=true&background=0d1117&ring=008D60&fire=00A9AC&currStreakLabel=00A9AC&currStreakNum=c9d1d9&sideNums=c9d1d9&sideLabels=c9d1d9&dates=8b949e&stroke=30363d" alt="GitHub streak"/>
 </p>
 
 ---
