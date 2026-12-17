@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#001F40"/><stop offset="1" stop-color="#00142b"/>
+  </linearGradient>
+  <linearGradient id="txt" x1="0" x2="1">
+    <stop offset="0" stop-color="#00A9AC"><animate attributeName="stop-color" values="#00A9AC;#008D60;#00A9AC" dur="6s" repeatCount="indefinite"/></stop>
+    <stop offset="1" stop-color="#FAFAFA"/>
+  </linearGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+    <path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity=".05"/>
+  </pattern>
+</defs>
+<style>
+  .name{font:700 54px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif;fill:url(#txt)}
+  .role{font:500 24px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif;fill:#FAFAFA}
+  .hello{font:500 18px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif;fill:#00A9AC;letter-spacing:4px}
+  @keyframes r0{0%,0.00%{opacity:0;transform:translateY(8px)}2.00%,22.00%{opacity:1;transform:translateY(0)}24.00%,100%{opacity:0;transform:translateY(-8px)}}.r0{animation:r0 12.0s infinite;opacity:0}@keyframes r1{0%,25.00%{opacity:0;transform:translateY(8px)}27.00%,47.00%{opacity:1;transform:translateY(0)}49.00%,100%{opacity:0;transform:translateY(-8px)}}.r1{animation:r1 12.0s infinite;opacity:0}@keyframes r2{0%,50.00%{opacity:0;transform:translateY(8px)}52.00%,72.00%{opacity:1;transform:translateY(0)}74.00%,100%{opacity:0;transform:translateY(-8px)}}.r2{animation:r2 12.0s infinite;opacity:0}@keyframes r3{0%,75.00%{opacity:0;transform:translateY(8px)}77.00%,97.00%{opacity:1;transform:translateY(0)}99.00%,100%{opacity:0;transform:translateY(-8px)}}.r3{animation:r3 12.0s infinite;opacity:0}
+  @media (prefers-reduced-motion: reduce){.role{animation:none}.r0{opacity:1}}
+</style>
+<rect width="1200" height="240" rx="18" fill="url(#bg)"/>
+<rect width="1200" height="240" rx="18" fill="url(#grid)"/>
+<path d="M-20 205 C 300 175, 600 235, 1220 200" fill="none" stroke="#00A9AC" stroke-opacity=".35" stroke-width="2" stroke-dasharray="6 8">
+  <animate attributeName="stroke-dashoffset" from="0" to="-28" dur="1.5s" repeatCount="indefinite"/>
+</path>
+<circle r="3" fill="#00A9AC"><animateMotion dur="9s" begin="0s" repeatCount="indefinite" path="M-20 205 C 300 175, 600 235, 1220 200"/></circle><circle r="3" fill="#008D60"><animateMotion dur="11s" begin="2.5s" repeatCount="indefinite" path="M-20 205 C 300 175, 600 235, 1220 200"/></circle><circle r="3" fill="#FAFAFA"><animateMotion dur="13s" begin="5s" repeatCount="indefinite" path="M-20 205 C 300 175, 600 235, 1220 200"/></circle><circle r="3" fill="#00A9AC"><animateMotion dur="10s" begin="7s" repeatCount="indefinite" path="M-20 205 C 300 175, 600 235, 1220 200"/></circle>
+<text class="hello" x="50%" y="62" text-anchor="middle">HI, I'M</text>
+<text class="name" x="50%" y="118" text-anchor="middle">Richard Benetti Fowler</text>
+<text class="role r0" x="50%" y="152" text-anchor="middle">Full-Stack Developer @ Imediato</text><text class="role r1" x="50%" y="152" text-anchor="middle">AI &amp; Automation</text><text class="role r2" x="50%" y="152" text-anchor="middle">Software Engineering Student</text><text class="role r3" x="50%" y="152" text-anchor="middle">Building software for logistics</text>
+</svg>
