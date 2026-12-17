@@ -157,10 +157,10 @@ def plural(n, word):
 
 def header(data):
     roles = [
-        "Full-Stack Developer @ Imediato",
+        "Building internal tools at Imediato",
         "AI &amp; Automation",
         "Software Engineering Student",
-        "Building software for logistics",
+        "Self-taught builder · JavaScript, TypeScript, Python",
     ]
     n = len(roles)
     per = 3.0
