@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" alt="Richard Benetti Fowler · Full-Stack Developer · AI & Automation" width="100%"/>
+  <img src="assets/header.svg" alt="Richard Benetti Fowler · Software Engineering Student · AI & Automation" width="100%"/>
 </p>
 
 <p align="center">
@@ -10,21 +10,21 @@
 
 ## 🚀 About me
 
-I'm a full-stack developer at **Imediato**, a transportation and logistics company, where I design and build internal software end to end: from data modeling and backend services to the interfaces our operations team uses every day.
+I work as an administrative assistant at **Imediato**, a transportation and logistics company. Seeing how much of the operation depended on spreadsheets and manual work, I started building internal software and automations on my own initiative, end to end: from data modeling and backend to the interfaces the operations team uses every day. That work was recognized by the company twice in 2026.
 
-I'm also pursuing a degree in **Software Engineering** at Anhanguera (expected 2029). I like turning messy, manual processes into reliable, automated tools, and I care about writing software that real people depend on.
+I'm pursuing a degree in **Software Engineering** at Anhanguera (expected 2029). I like turning messy, manual processes into reliable, automated tools, and I care about writing software that real people depend on.
 
 ## 🤖 AI & Automation
 
 - **AI-assisted engineering:** I work daily with AI coding agents (Claude Code), using custom skills and agent workflows to plan, build, test and review features.
-- **Business process automation:** at Imediato, I replace manual, spreadsheet-driven routines with internal tools that automate driver recruitment, registration and operational follow-up.
+- **Business process automation:** at Imediato, I built internal tools that replace manual, spreadsheet-driven routines for driver recruitment, registration and operational follow-up.
 - **AI video pipeline:** a personal project that turns long-form videos into short, platform-ready clips by picking high-engagement moments and automating download, splitting and editing.
 
 ## 📂 What's here
 
 → **[TransLog](https://github.com/richardfowler/translog)**: logistics control system for managing aggregated truck drivers, with registration, documents and operations in one place. *TypeScript · React · Vite*
 
-→ **Driver Recruitment Platform** *(private, Imediato)*: internal system that organizes the pipeline for recruiting and onboarding aggregated truck drivers.
+→ **Driver Recruitment Platform** *(private, built for Imediato)*: internal system that organizes the pipeline for recruiting and onboarding aggregated truck drivers.
 
 → **[Fitness Calculator](https://github.com/richardfowler/calculadora-fitness-python)**: command-line tool for BMI and basal metabolic rate (BMR). *Python*
 
