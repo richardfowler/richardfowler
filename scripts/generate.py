@@ -233,9 +233,9 @@ def stats_card(data):
     current, longest = streaks(data["days"])
     items = [
         ("Contributions (last year)", data["total"]),
-        ("Commits (incl. private)", data["commits"]),
+        ("Commits (last year)", data["commits"]),
         ("Pull requests", data["prs"]),
-        ("Repositories", f'{data["repos"]} ({data["private"]} private)'),
+        ("Repositories", f'{data["repos"]} ({data["private"]} private)' if data["private"] else data["repos"]),
         ("Current streak", plural(current, "day")),
         ("Longest streak", plural(longest, "day")),
     ]
@@ -272,7 +272,8 @@ def langs_card(data):
     body = (
         f'<clipPath id="c"><rect x="24" y="58" width="432" height="10" rx="5"/></clipPath>'
         f'<g clip-path="url(#c)">{"".join(bar)}</g>{"".join(rows)}'
-        f'<text class="l" x="24" y="250">By code size across my own repositories (private included)</text>'
+        f'<text class="l" x="24" y="250">By code size across my own repositories'
+        f'{" (private included)" if data["private"] else ""}</text>'
     )
     return card("Most used languages", 480, 270, body)
 
